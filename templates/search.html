@@ -43,32 +43,32 @@
 
   <form method="POST" action="{{ url_for('search') }}">
     <div class="form-group">
-      <label for="searchInput">Search by Title, Author, or Department</label>
+      <label style="color: aliceblue;" for="searchInput">Search by Title, Author, or Department</label>
       <input type="text" id="searchInput" name="search_query" class="form-control"
              placeholder="e.g., 'Dune', 'History', 'Jane Austen'" value="{{ search_query }}">
     </div>
 
     <div class="form-group">
-      <label for="categoryFilter">Department</label>
+      <label style="color: aliceblue;" for="categoryFilter">Department</label>
       <select id="categoryFilter" name="categoryFilter" class="form-control">
-        <option value="All Categories" {% if category_filter == 'All Categories' or category_filter == '' %}selected{% endif %}>All Categories</option>
-        <option value="CSE" {% if category_filter == 'CSE' %}selected{% endif %}>CSE</option>
-        <option value="ECE" {% if category_filter == 'ECE' %}selected{% endif %}>ECE</option>
-        <option value="EEE" {% if category_filter == 'EEE' %}selected{% endif %}>EEE</option>
-        <option value="CIV" {% if category_filter == 'CIV' %}selected{% endif %}>CIV</option>
-        <option value="ME" {% if category_filter == 'ME' %}selected{% endif %}>ME</option>
-        <option value="MBA" {% if category_filter == 'MBA' %}selected{% endif %}>MBA</option>
-        <option value="MCA" {% if category_filter == 'MCA' %}selected{% endif %}>MCA</option>
+        <option  style="color: rgb(0, 0, 0);" value="All Categories" {% if category_filter == 'All Categories' or category_filter == '' %}selected{% endif %}>All Categories</option>
+        <option style="color: rgb(0, 0, 0);" value="CSE" {% if category_filter == 'CSE' %}selected{% endif %}>CSE</option>
+        <option style="color: rgb(0, 0, 0);" value="ECE" {% if category_filter == 'ECE' %}selected{% endif %}>ECE</option>
+        <option style="color: rgb(0, 0, 0);" value="EEE" {% if category_filter == 'EEE' %}selected{% endif %}>EEE</option>
+        <option style="color: rgb(0, 0, 0);" value="CIV" {% if category_filter == 'CIV' %}selected{% endif %}>CIV</option>
+        <option style="color: rgb(0, 0, 0);" value="ME" {% if category_filter == 'ME' %}selected{% endif %}>ME</option>
+        <option style="color: rgb(0, 0, 0);" value="MBA" {% if category_filter == 'MBA' %}selected{% endif %}>MBA</option>
+        <option style="color: rgb(0, 0, 0);" value="MCA" {% if category_filter == 'MCA' %}selected{% endif %}>MCA</option>
       </select>
     </div>
 
     <div class="form-group">
-      <label for="availabilityFilter">Availability</label>
+      <label style="color: aliceblue;" for="availabilityFilter">Availability</label>
       <select id="availabilityFilter" name="availabilityFilter" class="form-control">
-        <option value="" {% if availability_filter == '' %}selected{% endif %}>All Books</option>
-        <option value="Available" {% if availability_filter == 'Available' %}selected{% endif %}>Available</option>
-        <option value="Checked Out" {% if availability_filter == 'Checked Out' %}selected{% endif %}>Checked Out</option>
-        <option value="Reserved" {% if availability_filter == 'Reserved' %}selected{% endif %}>Reserved</option>
+        <option style="color: rgb(0, 0, 0);" value="" {% if availability_filter == '' %}selected{% endif %}>All Books</option>
+        <option style="color: rgb(0, 0, 0);" value="Available" {% if availability_filter == 'Available' %}selected{% endif %}>Available</option>
+        <option style="color: rgb(0, 0, 0);" value="Checked Out" {% if availability_filter == 'Checked Out' %}selected{% endif %}>Checked Out</option>
+        <option style="color: rgb(0, 0, 0);" value="Reserved" {% if availability_filter == 'Reserved' %}selected{% endif %}>Reserved</option>
       </select>
     </div>
 
